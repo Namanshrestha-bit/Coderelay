@@ -46,8 +46,3 @@ Frontend code lives in [client/src](client/src). The [backend entry point](serve
 **Frontend.** Set the hosting project root to `client`. Before running `npm run build`, set `NEXT_PUBLIC_API_URL` to your backend HTTPS origin and `NEXT_PUBLIC_WS_URL` to the matching WSS origin. The client adds the API and socket paths. [client/.env.example](client/.env.example) lists the local defaults.
 
 **Repository and feedback.** Set `NEXT_PUBLIC_REPO_URL` to your GitHub repository to show its link in the app. To receive form submissions, set `NEXT_PUBLIC_FEEDBACK_URL` to your own public JSON POST endpoint. If you leave it empty, the feedback page directs visitors to the repository when configured. These public settings are embedded at build time.
-
-## License
-
-This edition is based on CodeSync and distributed under the [MIT License](LICENSE).
-
