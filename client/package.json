@@ -1,0 +1,26 @@
+{
+  "name": "coderelay-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CodeRelay room lobby and collaborative browser editor.",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "monaco-editor": "^0.55.1",
+    "nanoid": "^5.1.11",
+    "next": "16.2.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "yjs": "^13.6.30"
+  },
+  "devDependencies": {
+    "detect-port": "^2.1.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4"
+  }
+}
